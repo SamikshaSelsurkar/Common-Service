@@ -46,12 +46,10 @@ function toggleDocs(card, key) {
 
     if (!requiredDocuments[key]) return;
 
-    // Close other cards
     document.querySelectorAll(".card-documents").forEach(item => {
         if (item !== box) item.style.display = "none";
     });
 
-    // Toggle same card
     if (box.style.display === "block") {
         box.style.display = "none";
         return;
@@ -71,3 +69,10 @@ function toggleDocs(card, key) {
 function toggleMenu() {
     document.querySelector(".nav-links").classList.toggle("active");
 }
+
+/* 🔥 THIS IS THE IMPORTANT PART */
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.querySelector(".nav-links").classList.remove("active");
+    });
+});
