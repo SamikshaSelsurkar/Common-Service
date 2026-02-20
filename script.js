@@ -39,28 +39,33 @@ const requiredDocuments = {
     ]
 };
 
-function showDocs(docKey) {
+function toggleDocs(card, key) {
 
-    const docSection = document.getElementById("documents-section");
-    const docList = document.getElementById("docList");
+    const box = card.querySelector(".card-documents");
+    const ul = box.querySelector("ul");
 
-    if (!requiredDocuments.hasOwnProperty(docKey)) {
-        alert("Documents not available.");
+    if (!requiredDocuments[key]) return;
+
+    // Close other cards
+    document.querySelectorAll(".card-documents").forEach(item => {
+        if (item !== box) item.style.display = "none";
+    });
+
+    // Toggle same card
+    if (box.style.display === "block") {
+        box.style.display = "none";
         return;
     }
 
-    docList.innerHTML = "";
+    ul.innerHTML = "";
 
-    requiredDocuments[docKey].forEach(doc => {
+    requiredDocuments[key].forEach(doc => {
         const li = document.createElement("li");
         li.textContent = doc;
-        docList.appendChild(li);
+        ul.appendChild(li);
     });
 
-    docSection.style.display = "block";
-
-    // Smooth scroll to documents
-    docSection.scrollIntoView({ behavior: "smooth" });
+    box.style.display = "block";
 }
 
 function toggleMenu() {

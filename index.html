@@ -61,43 +61,66 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
             <p>Secure and durable lamination services.</p>
         </div>
 
-<div class="service-card" onclick="showDocs('pan')">
+<div class="service-card" onclick="toggleDocs(this,'pan')">
             <div class="service-icon">🆔</div>
             <h3>PAN Card Service</h3>
             <p>New PAN, Correction & Update.</p>
+            <div class="card-documents" style="display:none;">
+        <ul></ul>
+    </div>
         </div>
 
-        <div class="service-card" onclick="showDocs('job')">
+        <div class="service-card" onclick="toggleDocs(this,'job')">
             <div class="service-icon">📝</div>
             <h3>Job Application</h3>
             <p>Government & Private Form Filling.</p>
+            <div class="card-documents" style="display:none;">
+        <ul></ul>
+    </div>
         </div>
 
-        <div class="service-card" onclick="showDocs('caste')">
+        <div class="service-card" onclick="toggleDocs(this,'caste')">
             <div class="service-icon">📜</div>
             <h3>Caste Certificate</h3>
+            <div class="card-documents" style="display:none;">
+        <ul></ul>
+    </div>
         </div>
 
-        <div class="service-card" onclick="showDocs('domi')">
+        <div class="service-card" onclick="toggleDocs(this,'domi')">
             <div class="service-icon">🏠</div>
             <h3>Domicile Certificate</h3>
+            <div class="card-documents" style="display:none;">
+        <ul></ul>
+    </div>
         </div>
 
-        <div class="service-card" onclick="showDocs('non')">
+        <div class="service-card" onclick="toggleDocs(this,'non')">
             <div class="service-icon">🔍</div>
             <h3>Non-Criminal Certificate</h3>
+            <div class="card-documents" style="display:none;">
+        <ul></ul>
+    </div>
         </div>
 
-        <div class="service-card" onclick="showDocs('inc')">
+        <div class="service-card"onclick="toggleDocs(this,'inc')"
+>
             <div class="service-icon">💰</div>
             <h3>Income Certificate</h3>
+            <div class="card-documents" style="display:none;">
+        <ul></ul>
+    </div>
         </div>
-<div class="service-card" onclick="showDocs('aadhar')">
+<div class="service-card" onclick="toggleDocs(this,'aadhar')">
     <div class="service-icon">🏦</div>
     <h3>Aadhaar Banking Service</h3>
     <p>Money Withdrawal & Deposit via Aadhaar</p>
+    <div class="card-documents" style="display:none;">
+        <ul></ul>
+    </div>
 </div>
     </div>
+    
 </section>
 
 
@@ -162,14 +185,14 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     </div>
 </section>
 <!-- Documents Display Section -->
-<section id="documents-section" style="display:none;">
+<!-- <section id="documents-section" style="display:none;">
     <div class="section-title">
         <h2>Required Documents</h2>
     </div>
     <div class="documents-box">
         <ul id="docList"></ul>
     </div>
-</section>
+</section> -->
 <!-- Modal END -->
 <!-- Footer -->
 <footer>
